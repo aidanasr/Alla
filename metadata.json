@@ -1,0 +1,7 @@
+{
+  "name": "Healthy Path - Fast Food Awareness",
+  "description": "An interactive educational platform for female students about the risks of fast food and its impact on healthy behavior, designed as a Master's thesis project.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
